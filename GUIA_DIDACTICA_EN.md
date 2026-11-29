@@ -1,0 +1,64 @@
+# Didactic guide: Mido_2026
+
+[Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
+
+## Goal
+
+Learn how to use `Mido.bat` step by step, understand each option and verify the result.
+
+## Before you start
+
+The <bSecure</b Microsoft Windows Downloader
+
+## Step 1. Prepare the environment
+
+```bash
+git clone https://github.com/BENDER35/Mido_2026.git
+cd Mido_2026
+chmod +x Mido.bat
+```
+
+## Step 2. Test safely
+
+Run the help or dry-run mode first (if available) and read the output:
+
+```bash
+./Mido.bat --help
+```
+
+## Step 3. Run a real case
+
+```bash
+chmod +x Mido.sh
+./Mido.sh win11x64
+winget install -e --id Cygwin.Cygwin
+winget install -e --id MSYS2.MSYS2
+```
+
+## Step 4. Verify
+
+- Check the generated files and terminal output.
+- Run `git status` to confirm no unexpected changes.
+- If something fails, rerun with `--help` and review the requirements.
+
+## Exercises
+
+1. Run the script with each main option and note the differences.
+2. Change one parameter and explain how the result changes.
+3. Restore the initial state with `git checkout -- .`.
+
+## Troubleshooting
+
+| Symptom | Action |
+|---|---|
+| `Permission denied` | `chmod +x Mido.bat` |
+| Missing Python module | `python3 -m pip install <module>` |
+| Mirror not syncing | Check `GITLAB_TOKEN` / `GH_TOKEN` secrets |
+
+## Glossary
+
+- **script**: file with instructions to automate a task.
+- **mirror**: identical copy of the repository on another platform.
+- **dry-run**: simulation that changes nothing.
+
+For more context: The <bSecure</b Microsoft Windows Downloader.
