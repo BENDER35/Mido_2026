@@ -1,5 +1,7 @@
 # Mido_2026
 
+![Logo](logo.svg)
+
 Proyeutu **Mido_2026**, disponible pa Linux, Windows, Android (APK) y Termux.
 
 - Códigu: https://github.com/BENDER35/Mido_2026
